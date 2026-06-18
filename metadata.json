@@ -1,0 +1,6 @@
+{
+  "name": "Aadhiya",
+  "description": "An elegant, human-centric conversational assistant crafted in React and Express, featuring local persistence, code syntax blocks, and multiple chat histories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
